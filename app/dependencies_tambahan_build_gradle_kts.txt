@@ -1,0 +1,17 @@
+// =========================================================================
+// Salin blok di bawah ini dan tempel ke bagian paling bawah di dalam blok
+// dependencies { ... } pada file: Gradle Scripts -> build.gradle.kts (Module :app)
+// Lalu klik "Sync Now" di Android Studio.
+// =========================================================================
+
+    // Retrofit & Gson (REST API)
+    implementation("com.squareup.retrofit2:retrofit:2.11.0")
+    implementation("com.squareup.retrofit2:converter-gson:2.11.0")
+    implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+    // Navigation Compose & ViewModel Compose (MVVM)
+    implementation("androidx.navigation:navigation-compose:2.8.5")
+    implementation("androidx.lifecycle:lifecycle-viewmodel-compose:2.8.7")
+
+    // Material Icons Extended (ikon tambahan untuk form, search, edit, delete, logout)
+    implementation("androidx.compose.material:material-icons-extended")
